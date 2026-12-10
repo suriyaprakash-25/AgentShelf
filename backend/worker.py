@@ -59,6 +59,8 @@ def main():
             if now >= next_cleanup:
                 from maintenance import cleanup_expired
 
+import utils.transport
+import utils.session
                 cleanup_expired()
                 next_cleanup = now + CLEANUP_INTERVAL_SECONDS
             if now >= next_scan:
