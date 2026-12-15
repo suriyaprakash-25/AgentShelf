@@ -32,6 +32,8 @@ from app.routes.public import router as public_router
 from app.routes.sellers import router as sellers_router
 from app.routes.webhooks import router as webhooks_router
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("agentshelf")
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 logging.getLogger("uvicorn.access").disabled = True
